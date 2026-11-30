@@ -65,33 +65,17 @@ public class oUjia : MonoBehaviour
     }
 
     public bool playerEvalGame(){
-        bool evalLed = false;
 Debug.Log("playerEvalGame..");
-Debug.Log("clicked faces" + this.player.clickedFaces.Count);
-        if(this.player.clickedFaces.Count >= 3){
-         Debug.Log("grater Count");   
-            if(this.findTallyInFaces(this.player.clickedFaces)){
-
-               return true; 
-            }
-        }else{
-            Debug.Log("lower Count");   
-        }
-        return evalLed;
+      if(this.findTallyLineA1InPlayer()||this.findTallyLineA2InPlayer()||this.findTallyLineA3InPlayer()||this.findTallyLineA4InPlayer()||this.findTallyLineA5InPlayer()||this.findTallyLineA6InPlayer()||this.findTallyLineB1InPlayer()||this.findTallyLineC1InPlayer()){
+        this.playerHasWon = true;
+      }
     }
 
        public bool diabloEvalGame(){
-        bool evalLed = false;
 Debug.Log("oujia evaluando el gane diablo..");
-        if(this.diablo.sonrisasDelDiablo.Count >= 3){
-            if(this.findTallyInFaces(this.diablo.sonrisasDelDiablo)){
-                
-                return true;
-            }
-        }else{
-            Debug.Log("lower Count");   
+        if(this.findTallyLineA1InDiablo()){
+            this.diabloHasWon = true;//renzo deje de fumar piedra, lo quieren matar en el llano de Alajuela
         }
-        return evalLed;
     }
 
     bool findTallyInFaces(List<string> clickedFaces){
@@ -129,11 +113,125 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
+    private bool findTallyLineA2InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA2)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
 
+    private bool findTallyLineA3InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA3)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private bool findTallyLineA4InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA4)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private bool findTallyLineA5InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA5)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private bool findTallyLineA6InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA6)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private bool findTallyLineB1InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineB1)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private bool findTallyLineC1InPlayer(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineC1)
+        {
+            if(this.player.clickedFaces.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
     /**tallys del diablo**/
-private void findTallyLineA1InDiablo(){
-//must buble winner to the update
-}
+    private void findTallyLineA1InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA1)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
 
     /****/
 
@@ -142,10 +240,10 @@ private void findTallyLineA1InDiablo(){
     {
         //bubble winner to the update
         if(this.diabloHasWon){
-
+Debug.Log("Diablo mas hijueputa..");
         }
         if(this.playerHasWon){
-
+Debug.Log("Cuando gane el player habre los confites de delta8 y se fuma uno de colon ..");
         }
     }
 }
