@@ -73,8 +73,8 @@ Debug.Log("playerEvalGame..");
 
        public bool diabloEvalGame(){
 Debug.Log("oujia evaluando el gane diablo..");
-        if(this.findTallyLineA1InDiablo()){
-            this.diabloHasWon = true;//renzo deje de fumar piedra, lo quieren matar en el llano de Alajuela
+        if(this.findTallyLineA1InDiablo()||){
+            this.diabloHasWon = true;
         }
     }
 
@@ -222,6 +222,111 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA1)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineA2InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA2)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineA3InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA3)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineA4InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA4)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineA5InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA5)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineA6InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineA6)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineB1InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineB1)
+        {
+            if(this.diablo.sonrisasDelDiablo.Contains(face)){
+                timesFound = timesFound + 1;
+            }
+        }
+        if(timesFound == 3){
+            result = true;
+        }
+        return result;
+    }
+
+    private void findTallyLineC1InDiablo(){
+        bool result = false;
+        int timesFound = 0;
+        foreach (string face in this.LineC1)
         {
             if(this.diablo.sonrisasDelDiablo.Contains(face)){
                 timesFound = timesFound + 1;
