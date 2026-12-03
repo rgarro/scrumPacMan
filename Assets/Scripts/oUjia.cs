@@ -73,7 +73,7 @@ Debug.Log("playerEvalGame..");
 
        public bool diabloEvalGame(){
 Debug.Log("oujia evaluando el gane diablo..");
-        if(this.findTallyLineA1InDiablo()||this.findTallyLineA2InDiablo()){
+        if(this.findTallyLineA1InDiablo()||this.findTallyLineA2InDiablo()||this.findTallyLineA3InDiablo()||this.findTallyLineA4InDiablo()||this.findTallyLineA5InDiablo()||this.findTallyLineA6InDiablo()||this.findTallyLineB1InDiablo()||this.findTallyLineC1InDiablo()){
             this.diabloHasWon = true;
         }
     }
@@ -91,7 +91,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
     }
 
     void ganaElDiablo(){
-
+        this.updateText.setFlashMsg("Computer Won !!");
     }
 
     private void tallyTHeWin(){}
@@ -346,9 +346,11 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         //bubble winner to the update
         if(this.diabloHasWon){
 Debug.Log("Diablo mas hijueputa..");
+            this.ganaElDiablo();
         }
         if(this.playerHasWon){
-Debug.Log("Cuando gane el player habre los confites de delta8 y se fuma uno de colon ..");
+Debug.Log("fume a los tres ganes");
+this.playerHasWon
         }
     }
 }
