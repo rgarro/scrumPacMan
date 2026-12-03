@@ -73,7 +73,7 @@ Debug.Log("playerEvalGame..");
 
        public bool diabloEvalGame(){
 Debug.Log("oujia evaluando el gane diablo..");
-        if(this.findTallyLineA1InDiablo()||){
+        if(this.findTallyLineA1InDiablo()||this.findTallyLineA2InDiablo()){
             this.diabloHasWon = true;
         }
     }
