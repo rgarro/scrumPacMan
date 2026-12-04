@@ -158,7 +158,9 @@ public class diabloDelTicTacToe : MonoBehaviour
             }
             this.diabloRie(valorCaraPorEscoger);
             //checkif winner
-            this.guija.diabloEvalGame();//ojo esta va atras CARNAVAL 11 11 me regale mota
+            this.guija.diabloEvalGame();
+            //Ministro de Cultura dejeme vender el disfraz de diablo y sus amigos en una esquina de chepetown
+            this.guija.seAcabaronLosTurnos = this.guija.gameReachedMaxNumberOfTurns();
             this.turnoDelPlayer();
         }
        /*

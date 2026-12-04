@@ -54,7 +54,8 @@ public class oUjia : MonoBehaviour
     public GameObject TallyC1;   
 
     private bool diabloHasWon = false;
-    private bool playerHasWon = false;     
+    private bool playerHasWon = false;
+    public bool seAcabaronLosTurnos = false;     
 
     // Start is called before the first frame update
     void Start()
@@ -78,6 +79,15 @@ Debug.Log("oujia evaluando el gane diablo..");
         }
     }
 
+    public bool gameReachedMaxNumberOfTurns(){
+        int counted_turns = this.diablo.sonrisasDelDiablo.Count() + this.player.clickedFaces.Count();
+        if(counted_turns < 9){
+            return false;
+        }else{
+            return true;
+        }
+    }
+
     bool findTallyInFaces(List<string> clickedFaces){
         bool existsContains = false;//bowling Tenacios D
 Debug.Log("hay tally o no?.."); //dinosaurs.Contains("Deinonychus")); 
@@ -92,6 +102,10 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
 
     void ganaElDiablo(){
         this.updateText.setFlashMsg("Computer Won !!");
+    }
+
+    void empate(){
+        this.updateText.setFlashMsg("JUEGO EMPATADO !!");
     }
 
     private void tallyTHeWin(){}
@@ -350,7 +364,10 @@ Debug.Log("Diablo mas hijueputa..");
         }
         if(this.playerHasWon){
 Debug.Log("fume a los tres ganes");
-this.playerHasWon
+            this.playerWins();
+        }
+        if(this.seAcabaronLosTurnos){
+            Debug.Log("fume a los tres ganes");
         }
     }
 }
