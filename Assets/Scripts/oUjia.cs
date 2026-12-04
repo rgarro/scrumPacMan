@@ -367,7 +367,8 @@ Debug.Log("fume a los tres ganes");
             this.playerWins();
         }
         if(this.seAcabaronLosTurnos){
-            Debug.Log("fume a los tres ganes");
+            Debug.Log("les gano beetlejuice");
+            this.empate();
         }
     }
 }
