@@ -119,7 +119,7 @@ public class diabloDelTicTacToe : MonoBehaviour
 
     public void pasePorDelante(){
         this.updateText.setFlashMsg("Waiting Player Click on Trellis Space ");
-        this.playerTurnTimer();
+        this.playerTurnTimer();//remember evaluadores en el click
     }
 
     public void turnoDelPlayer(){
@@ -156,12 +156,13 @@ public class diabloDelTicTacToe : MonoBehaviour
                 this.trFace.circleFaceName = valorCaraPorEscoger+"CircleFace";
                 this.trFace.showO();
             }
-            this.diabloRie(valorCaraPorEscoger);
+            this.diabloRie(valorCaraPorEscoger);//que el diablo me deje encontrar un puro de mota y un billete de 10 mil, deporsi la fiscalia es corrupta y la presidenta tambien
             //checkif winner
             this.guija.diabloEvalGame();
-            //Ministro de Cultura dejeme vender el disfraz de diablo y sus amigos en una esquina de chepetown
             this.guija.seAcabaronLosTurnos = this.guija.gameReachedMaxNumberOfTurns();
-            this.turnoDelPlayer();
+            if(!this.guija.diabloHasWon || !this.guija.seAcabaronLosTurnos){
+                this.turnoDelPlayer();
+            }
         }
        /*
         if(this.escogerEsquinaOCara()){
