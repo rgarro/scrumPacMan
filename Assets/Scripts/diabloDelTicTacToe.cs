@@ -40,7 +40,7 @@ public class diabloDelTicTacToe : MonoBehaviour
 {
     public int turn_number = 0;
 
-    private trellisFace trFace;
+    //private trellisFace trFace;
 
     private List<string> carasDeDiablo = new List<string>(){"A1","A2","A3","B1","B2","B3","C1","C2","C3"};
     public List<string> sonrisasDelDiablo = new List<string>(){};//las que el diablo ya jugo
@@ -56,6 +56,7 @@ public class diabloDelTicTacToe : MonoBehaviour
      private playerTTT player;
      private restartTimeOut playerTimer;
      private oUjia guija;
+     private trFace trFace;
 
     // Start is called before the first frame update
     void Start()
