@@ -65,7 +65,7 @@ public class oUjia : MonoBehaviour
         this.updateText = GameObject.FindWithTag("teletranClone").GetComponent<flasyText>();
     }
 
-    public bool playerEvalGame(){
+    public void playerEvalGame(){
 Debug.Log("playerEvalGame..");
       if(this.findTallyLineA1InPlayer()||this.findTallyLineA2InPlayer()||this.findTallyLineA3InPlayer()||this.findTallyLineA4InPlayer()||this.findTallyLineA5InPlayer()||this.findTallyLineA6InPlayer()||this.findTallyLineB1InPlayer()||this.findTallyLineC1InPlayer()){
         this.playerHasWon = true;
