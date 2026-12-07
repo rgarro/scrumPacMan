@@ -56,7 +56,8 @@ public class diabloDelTicTacToe : MonoBehaviour
      private playerTTT player;
      private restartTimeOut playerTimer;
      private oUjia guija;
-     private trFace trFace;
+     //private trFace trFace;
+     private trellisFace trFace;
 
     // Start is called before the first frame update
     void Start()
@@ -65,7 +66,8 @@ public class diabloDelTicTacToe : MonoBehaviour
         this.player = GameObject.FindWithTag("teletranClone").GetComponent<playerTTT>();
         this.playerTimer = GameObject.FindWithTag("teletranClone").GetComponent<restartTimeOut>();
         this.guija = GameObject.FindWithTag("teletranClone").GetComponent<oUjia>();
-        this.trFace = GameObject.FindWithTag("teletranClone").GetComponent<trFace>();
+        //this.trFace = GameObject.FindWithTag("teletranClone").GetComponent<trFace>();
+        this.trFace = GameObject.FindWithTag("teletranClone").GetComponent<trellisFace>();
     }
 
     public void diabloRie(string faceTag){
