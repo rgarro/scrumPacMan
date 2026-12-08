@@ -23,6 +23,7 @@ public class playerTTT : MonoBehaviour
 
     public bool is_x = false;
     public bool is_o = false;
+    
     //private string[] clickedFaces = {};
     public List<string> clickedFaces = new List<string>();//C# types
     //private string[] clickedXFaces = {};

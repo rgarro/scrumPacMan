@@ -53,8 +53,8 @@ public class oUjia : MonoBehaviour
     public GameObject TallyB1;
     public GameObject TallyC1;   
 
-    private bool diabloHasWon = false;
-    private bool playerHasWon = false;
+    public bool diabloHasWon = false;
+    public bool playerHasWon = false;
     public bool seAcabaronLosTurnos = false;     
 
     // Start is called before the first frame update
@@ -232,7 +232,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
     /**tallys del diablo**/
-    private void findTallyLineA1InDiablo(){
+    private bool findTallyLineA1InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA1)
@@ -247,7 +247,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineA2InDiablo(){
+    private bool findTallyLineA2InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA2)
@@ -262,7 +262,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineA3InDiablo(){
+    private bool findTallyLineA3InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA3)
@@ -277,7 +277,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineA4InDiablo(){
+    private bool findTallyLineA4InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA4)
@@ -292,7 +292,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineA5InDiablo(){
+    private bool findTallyLineA5InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA5)
@@ -307,7 +307,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineA6InDiablo(){
+    private bool findTallyLineA6InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineA6)
@@ -322,7 +322,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineB1InDiablo(){
+    private bool findTallyLineB1InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineB1)
@@ -337,7 +337,7 @@ Debug.Log("clickedfaces:"+clickedFaces.Contains("A1"));
         return result;
     }
 
-    private void findTallyLineC1InDiablo(){
+    private bool findTallyLineC1InDiablo(){
         bool result = false;
         int timesFound = 0;
         foreach (string face in this.LineC1)
