@@ -76,7 +76,7 @@ public class restartTimeOut : MonoBehaviour
     }
 
     public void stopTimer(){
-        Debug.Log("stoping the timer ");
+        //Debug.Log("stoping the timer ");
         StopCoroutine(updateTimerString());
         this.timeOutStr = "";
     }
